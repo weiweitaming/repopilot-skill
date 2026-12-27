@@ -1,0 +1,4 @@
+interface:
+  display_name: "RepoPilot"
+  short_description: "按固定版本、目标入口和设备证据静态评估开源项目复现路径"
+  default_prompt: "用 $repopilot 核对这个项目在当前设备上的复现入口、阻塞条件和下一步。"
